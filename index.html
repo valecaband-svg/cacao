@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le Petit Cacao — Postres de chocolate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Inter:wght@400&family=JetBrains+Mono:wght@400&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+<html lang="es" class="js">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar" aria-label="Postres artesanales con ingredientes 100% naturales y frescos">
+	<div class="track" aria-hidden="true">
+	</div>
+</div>
+<header>
+<a class="logo" href="#inicio">
+	<svg width="28" height="22" viewBox="0 0 28 22" aria-hidden="true">
+	<rect x="1" y="7" width="26" height="14" rx="2" fill="#B99374"/>
+	<rect x="5" y="2" width="18" height="6" rx="1.5" fill="#B99374" opacity=".6"/>
+</svg>LE PETIT CACAO</a>
+<nav id="nav" aria-label="Principal"><a href="#categorias">Categorías</a>
+	<a href="#nosotros">Nosotros</a>
+	<a href="#carrito" id="cnav" aria-live="polite">Carrito (0)</a>
+</nav>
+</header>
+<main id="top">
+<div data-view="home">
+<section class="hero">
+<div>
+<h1><span><i>Postres</i></span><span><i>de chocolate</i></span></h1>
+<p>Postres artesanales únicos y personalizados, con ingredientes 100% naturales y frescos.</p>
+<a class="btn" href="#categorias">Ver los postres</a>
+</div>
+<img class="whisk" src="img/batidor.png" alt="Batidor con chocolate derretido">
+</section>
+<section class="cat rise" id="categorias">
+	<div class="head">
+	<span>Categorías</span>
+	<span>4 tipos de chocolate</span>
+</div>
+<div class="rule" data-r></div>
+<div class="title"><div class="h" data-r>
+	<h2><span>Categorías</span></h2>
+</div>
+</div>
+<div class="grid" id="tiles">
+</div>
+</section>
+<section class="about" id="nosotros">
+<h2>Le Petit Cacao</h2>
+<div>
+<h3>Misión</h3>
+<p>Ofrecemos postres artesanales únicos y personalizados, con ingredientes 100% naturales y frescos. Buscamos brindar diseños nunca antes vistos, con un precio y sabor excelentes.</p>
+<h3>Visión</h3>
+<p>Consolidarnos en los próximos años como la repostería favorita y de mayor prestigio en nuestra ciudad, siendo reconocidos por la excelencia en nuestros sabores y en nuestros diseños.</p>
+<h3>Giro industrial</h3>
+<p>Transformamos la materia prima (cacao y productos de panadería) en distintas presentaciones y exquisitos sabores.</p>
+</div>
+</section>
+</div>
+<div data-view="cat" id="vcat" hidden>
+</div>
+<div data-view="cart" id="vcart" hidden>
+</div>
+<section class="fv" id="vform" hidden>
+<div class="drip"></div>
+<form id="fv">
+<h2 class="tituloform">Le Petit Cacao</h2>
+<div class="sum" id="sum"></div>
+<div>
+	<label for="nombre">Nombre completo:</label>
+	<input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+</div>
+<div>
+	<label for="correo">Correo electrónico:</label>
+	<input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+</div>
+<div>
+	<label for="fecha">Fecha de nacimiento:</label>
+	<input type="date" id="fecha" name="fecha">
+</div>
+
+<div><label for="Estado">Estado de México:</label>
+<select id="estado" name="estado">
+<option value="">Selecciona el Estado</option>
+<option value="Ags.">Aguascalientes</option>
+<option value="B.C.">Baja California</option>
+<option value="B.C.S.">Baja California Sur</option>
+<option value="Camp">Campeche</option>
+<option value="Chis.">Chiapas</option>
+<option value="Chih">Chihuahua</option>
+<option value="CDMX">Ciudad de México</option>
+<option value="Coah.">Coahuila</option>
+<option value="Col.">Colima</option>
+<option value="Dgo.">Durango</option>
+<option value="Edo. Méx.">Estado de México</option>
+<option value="Gto-">Guanajuato</option>
+<option value="Gro.">Guerrero</option>
+<option value="Hgo.">Higaldo</option>
+<option value="Jal.">Jalisco</option>
+<option value="Mich.">Michoacan</option>
+<option value="Mor.">Morelos</option>
+<option value="Nay.">Nayarit</option>
+<option value="N.L.">Nuevo León</option>
+<option value="Oax.">Oaxaca</option>
+<option value="Pue.">Puebla</option>
+<option value="Qro.">Queretaro</option>
+<option value="Q. Roo">Quintana Roo</option>
+<option value="S.L.P.">San Luis Potosí</option>
+<option value="Sin.">Sinaloa</option>
+<option value="Son.">Sonora</option>
+<option value="Tab.">Tabasco</option>
+<option value="Tamps.">Tamaulipas</option>
+<option value="Tlax.">Tlaxcala</option>
+<option value="Ver.">Veracruz</option>
+<option value="Yuc.">Yucatán</option>
+<option value="Zac.">Zacatecas</option>
+</select>
+</div>
+<div>
+	<label>Género:</label>
+	<input type="radio" id="m" name="genero" value="masculino"> 
+	<label for="m" style="display:inline;font-weight:normal">Masculino</label>
+	 <input type="radio" id="f" name="genero" value="femenino"> 
+	 <label for="f" style="display:inline;font-weight:normal">Femenino</label>
+	</div>
+	 <input type="radio" id="P" name="genero" value="prefiero no decirlo"> 
+	 <label for="P" style="display:inline;font-weight:normal">Prefiero no decirlo</label> 
+<div>
+	<label for="comentarios">Comentarios o mensaje:</label>
+	<textarea id="comentarios" name="comentarios" rows="3" placeholder="Escribe algo aquí..."></textarea>
+</div>
+<div>
+	<input type="checkbox" id="terminos" name="terminos" required> 
+	<label for="terminos" style="display:inline;font-weight:normal">Acepto los términos y condiciones</label>
+</div>
+<button type="submit">Pagar</button>
+</form>
+</section>
+</main>
+<div class="modal" id="modal" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="mt">
+	<h2 id="mt">¡Gracias por tu compra!</h2>
+	<p id="mp"></p>
+	<button class="btn buy" id="gohome" type="button">Volver al inicio</button>
+</div>
+</div>
+<footer>
+<a class="logo" href="#inicio">LE PETIT CACAO</a>
+<small>Postres artesanales de chocolate</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
